@@ -1,20 +1,19 @@
 # 🌌 Phronesis.IA
-### PLUS QU'UNE IA • UNE VISION
 
-Bienvenue sur **Phronesis.IA**, ton assistant intelligent nouvelle génération.
+**Rien n'est trop complexe.**
 
-Phronesis.IA a pour objectif de rendre l'intelligence artificielle accessible, intuitive et performante.
+Bienvenue sur **Phronesis.IA**, une intelligence artificielle conçue pour répondre à vos questions, vous accompagner dans vos projets et relever des tâches complexes.
 
 ## ✨ Fonctionnalités
 
 - 💬 Assistant conversationnel intelligent
-- 🧠 Mode normal et tâches complexes
+- 🧠 Mode normal et mode tâches complexes
 - 🌐 Recherche sur Internet avec Google Search
 - 📄 Analyse de fichiers PDF, TXT, MD, CSV et DOCX
-- 🖼️ Analyse d'images envoyées par l'utilisateur
+- 🖼️ Analyse d'images
 - 🌍 Prise en charge de nombreuses langues
 - 🔒 Protection des clés API côté serveur
-- ⚡ Interface moderne avec Streamlit
+- ⚡ Interface moderne et intuitive
 
 ## 🛠️ Technologies
 
@@ -47,10 +46,6 @@ Lancer l'application :
 streamlit run app.py
 ```
 
-## 💎 Phronesis.IA
+---
 
-**Plus qu'une IA, une vision.**
-
-Une tâche simple ? Un défi complexe ?
-
-Phronesis.IA est là pour vous accompagner.
+**Phronesis.IA — Rien n'est trop complexe.**
